@@ -7,11 +7,9 @@
 ## 📌 Project Description
 This project is an **End-to-End** Data Science solution applied to the real estate sector (PropTech). The objective is to predict the monthly rental price of a property in Madrid based on its physical characteristics and location.
 
-🔗 **[Try the Interactive Web Application Here] (We will add the Streamlit link later)**
-
 ## 🚀 Project Phases
 
-1. **Data Collection (Webscrapping) and Cleaning:** Dataset of properties in Madrid (670 initial records). Handling missing values, outlier removal, and feature engineering (Target Encoding for neighborhoods).
+1. **Data Collection (Web Scraping) and Cleaning:** Dataset of properties in Madrid (670 initial records). Handling missing values, outlier removal, and feature engineering (Target Encoding for neighborhoods).
 2. **Exploratory Analysis (EDA) and NLP:**
     - Analysis of price distribution and geographical variables.
     - Financial Sentiment Analysis (NLP) extracting the monetary impact of keywords in descriptions (e.g., "Luxury", "Penthouse", "Interior").
